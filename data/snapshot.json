@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-04T21:00:18+00:00",
-  "stars": 239,
+  "checked_at": "2026-12-05T08:04:55+00:00",
+  "stars": 243,
   "repos": 14,
   "forks": 14,
-  "downloads": 6614,
+  "downloads": 6630,
   "projects": [
     {
       "name": "Bilibili_Innocent_Lab",
       "description": "Modular Android runtime exploration.",
-      "stars": 203,
+      "stars": 207,
       "version": "v1.2.3",
-      "downloads": 4884
+      "downloads": 4900
     },
     {
       "name": "LumenCoacervationEngine",
@@ -1520,6 +1520,10 @@
     [
       "2026-12-04",
       1
+    ],
+    [
+      "2026-12-05",
+      0
     ]
   ],
   "calendar_source": "https://github.com/users/jichuo1/contributions"
