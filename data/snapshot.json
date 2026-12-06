@@ -1,37 +1,37 @@
 {
-  "checked_at": "2026-12-06T07:51:12+00:00",
-  "stars": 243,
+  "checked_at": "2026-12-06T20:43:35+00:00",
+  "stars": 246,
   "repos": 14,
   "forks": 14,
-  "downloads": 6701,
+  "downloads": 6798,
   "projects": [
     {
       "name": "Bilibili_Innocent_Lab",
       "description": "Modular Android runtime exploration.",
-      "stars": 207,
+      "stars": 210,
       "version": "v1.2.3",
-      "downloads": 4967
+      "downloads": 4992
     },
     {
       "name": "LumenCoacervationEngine",
       "description": "Materials and motion for Android View.",
       "stars": 6,
-      "version": "1.6.2",
-      "downloads": 1157
+      "version": "1.6.4",
+      "downloads": 1199
     },
     {
       "name": "SplashScreenAdvanced",
       "description": "A considered start to every app.",
       "stars": 29,
-      "version": "v1.1.0",
-      "downloads": 474
+      "version": "v1.1.1",
+      "downloads": 488
     },
     {
       "name": "GlobalTokenTracker",
       "description": "Native visibility into AI coding usage.",
       "stars": 0,
       "version": "v1.0.2",
-      "downloads": 103
+      "downloads": 119
     }
   ],
   "languages": {
