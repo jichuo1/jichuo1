@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-05T20:42:35+00:00",
+  "checked_at": "2026-12-06T07:51:12+00:00",
   "stars": 243,
   "repos": 14,
   "forks": 14,
-  "downloads": 6677,
+  "downloads": 6701,
   "projects": [
     {
       "name": "Bilibili_Innocent_Lab",
       "description": "Modular Android runtime exploration.",
       "stars": 207,
       "version": "v1.2.3",
-      "downloads": 4946
+      "downloads": 4967
     },
     {
       "name": "LumenCoacervationEngine",
       "description": "Materials and motion for Android View.",
       "stars": 6,
       "version": "1.6.2",
-      "downloads": 1154
+      "downloads": 1157
     },
     {
       "name": "SplashScreenAdvanced",
@@ -41,34 +41,6 @@
     "Other": 2
   },
   "calendar": [
-    [
-      "2025-11-30",
-      0
-    ],
-    [
-      "2025-12-01",
-      0
-    ],
-    [
-      "2025-12-02",
-      0
-    ],
-    [
-      "2025-12-03",
-      0
-    ],
-    [
-      "2025-12-04",
-      0
-    ],
-    [
-      "2025-12-05",
-      0
-    ],
-    [
-      "2025-12-06",
-      0
-    ],
     [
       "2025-12-07",
       0
@@ -1523,7 +1495,11 @@
     ],
     [
       "2026-12-05",
-      0
+      1
+    ],
+    [
+      "2026-12-06",
+      1
     ]
   ],
   "calendar_source": "https://github.com/users/jichuo1/contributions"
