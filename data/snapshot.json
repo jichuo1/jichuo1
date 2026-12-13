@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-12T09:46:18+00:00",
-  "stars": 255,
+  "checked_at": "2026-12-13T04:42:22+00:00",
+  "stars": 257,
   "repos": 14,
   "forks": 14,
-  "downloads": 7284,
+  "downloads": 7359,
   "projects": [
     {
       "name": "Bilibili_Innocent_Lab",
       "description": "Modular Android runtime exploration.",
-      "stars": 219,
+      "stars": 221,
       "version": "v1.2.4",
-      "downloads": 5344
+      "downloads": 5404
     },
     {
       "name": "LumenCoacervationEngine",
@@ -24,7 +24,7 @@
       "description": "A considered start to every app.",
       "stars": 30,
       "version": "v1.1.2",
-      "downloads": 577
+      "downloads": 592
     },
     {
       "name": "GlobalTokenTracker",
@@ -41,34 +41,6 @@
     "Other": 2
   },
   "calendar": [
-    [
-      "2025-12-07",
-      0
-    ],
-    [
-      "2025-12-08",
-      0
-    ],
-    [
-      "2025-12-09",
-      0
-    ],
-    [
-      "2025-12-10",
-      0
-    ],
-    [
-      "2025-12-11",
-      0
-    ],
-    [
-      "2025-12-12",
-      0
-    ],
-    [
-      "2025-12-13",
-      0
-    ],
     [
       "2025-12-14",
       0
@@ -1524,6 +1496,10 @@
     [
       "2026-12-12",
       1
+    ],
+    [
+      "2026-12-13",
+      0
     ]
   ],
   "calendar_source": "https://github.com/users/jichuo1/contributions"
