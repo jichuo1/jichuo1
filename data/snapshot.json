@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-19T21:30:11+00:00",
+  "checked_at": "2026-12-20T05:20:50+00:00",
   "stars": 270,
   "repos": 15,
   "forks": 15,
-  "downloads": 8100,
+  "downloads": 8137,
   "projects": [
     {
       "name": "Bilibili_Innocent_Lab",
       "description": "Modular Android runtime exploration.",
       "stars": 234,
       "version": "v1.2.5",
-      "downloads": 6071
+      "downloads": 6103
     },
     {
       "name": "LumenCoacervationEngine",
@@ -24,7 +24,7 @@
       "description": "A considered start to every app.",
       "stars": 29,
       "version": "v1.1.2",
-      "downloads": 659
+      "downloads": 664
     },
     {
       "name": "GlobalTokenTracker",
@@ -42,34 +42,6 @@
     "JavaScript": 1
   },
   "calendar": [
-    [
-      "2025-12-14",
-      0
-    ],
-    [
-      "2025-12-15",
-      0
-    ],
-    [
-      "2025-12-16",
-      0
-    ],
-    [
-      "2025-12-17",
-      0
-    ],
-    [
-      "2025-12-18",
-      0
-    ],
-    [
-      "2025-12-19",
-      0
-    ],
-    [
-      "2025-12-20",
-      0
-    ],
     [
       "2025-12-21",
       0
@@ -1524,6 +1496,10 @@
     ],
     [
       "2026-12-19",
+      0
+    ],
+    [
+      "2026-12-20",
       0
     ]
   ],
