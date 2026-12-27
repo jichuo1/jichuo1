@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-27T13:40:36+00:00",
+  "checked_at": "2026-12-27T22:28:56+00:00",
   "stars": 285,
   "repos": 15,
   "forks": 15,
-  "downloads": 8998,
+  "downloads": 9018,
   "projects": [
     {
       "name": "Bilibili_Innocent_Lab",
       "description": "Modular Android runtime exploration.",
       "stars": 247,
       "version": "v1.2.6",
-      "downloads": 6846
+      "downloads": 6862
     },
     {
       "name": "LumenCoacervationEngine",
@@ -24,7 +24,7 @@
       "description": "A considered start to every app.",
       "stars": 30,
       "version": "v1.1.3",
-      "downloads": 779
+      "downloads": 783
     },
     {
       "name": "GlobalTokenTracker",
